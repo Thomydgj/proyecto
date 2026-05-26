@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monitor Arduino</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="bg-shape bg-a"></div>
+<div class="bg-shape bg-b"></div>
+
+<main class="page">
+    <header class="hero">
+        <h1>Monitor Arduino En Vivo</h1>
+        <p>MPU-6050 + pulsador + potenciometro</p>
+    </header>
+
+    <section class="api-config">
+        <label for="apiBase">API base</label>
+        <input id="apiBase" type="text" placeholder="http://localhost:8080">
+        <button id="btnConnect">Conectar</button>
+        <span id="statusText" class="status">Sin datos aun</span>
+    </section>
+
+    <section class="cards">
+        <article class="card">
+            <h2>Acelerometro X</h2>
+            <p id="axValue" class="value">0.00</p>
+        </article>
+
+        <article class="card">
+            <h2>Acelerometro Y</h2>
+            <p id="ayValue" class="value">0.00</p>
+        </article>
+
+        <article class="card">
+            <h2>Acelerometro Z</h2>
+            <p id="azValue" class="value">0.00</p>
+        </article>
+
+        <article class="card">
+            <h2>Potenciometro</h2>
+            <p id="potValue" class="value">0</p>
+        </article>
+    </section>
+
+    <section class="button-card">
+        <h2>Pulsador</h2>
+        <div class="button-row">
+            <div id="buttonIndicator" class="indicator"></div>
+            <strong id="buttonLabel">NO PRESIONADO</strong>
+        </div>
+    </section>
+
+    <section class="scroll-card">
+        <h2>Scroll horizontal controlado por potenciometro</h2>
+        <div id="scrollWrap" class="scroll-wrap">
+            <div class="track">
+                <div class="tile">1</div><div class="tile">2</div><div class="tile">3</div><div class="tile">4</div>
+                <div class="tile">5</div><div class="tile">6</div><div class="tile">7</div><div class="tile">8</div>
+                <div class="tile">9</div><div class="tile">10</div><div class="tile">11</div><div class="tile">12</div>
+                <div class="tile">13</div><div class="tile">14</div><div class="tile">15</div><div class="tile">16</div>
+                <div class="tile">17</div><div class="tile">18</div><div class="tile">19</div><div class="tile">20</div>
+                <div class="tile">21</div><div class="tile">22</div><div class="tile">23</div><div class="tile">24</div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<script src="/app.js"></script>
+</body>
+</html>
